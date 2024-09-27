@@ -1,0 +1,3 @@
+> [[1]](https://autonomylogic.com/docs/2-4-physical-addressing/) Autonomy. (2024, 12 de abril). 2.4 Physical Addressing – Autonomy. Autonomy – Open-source PLC Software. [https://autonomylogic.com/docs/2-4-physical-addressing/](https://autonomylogic.com/docs/2-4-physical-addressing/)
+
+> [[2]](https://www.youtube.com/watch?v=uDrH5IA1yZA) El Profe Zurco. (2023, 9 de octubre). ⚡ OpenPLC Webinar PLC ladder con Arduino, instalación, configuración y carga de programa USB-CH340 [Video]. YouTube. [https://www.youtube.com/watch?v=uDrH5IA1yZA](https://www.youtube.com/watch?v=uDrH5IA1yZA)
