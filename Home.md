@@ -1,5 +1,5 @@
 # Integrantes
-* Juan Sebastian Pardo Parra - Ingeniería Informática - 242707 
+* Juan Sebastián Pardo Parra - Ingeniería Informática - 242707 
 * Sergio Andres González Roa - Ingeniería Informática - 242573 
 # Introducción
 Con el fin de cumplir con los objetivos propuestos en la asignación propuesta por el profesor, se llevó a cabo este taller, el cual tiene como objetivo diseñar y validar un sistema automatizado para monitorear los niveles de líquidos en un tanque químico utilizando lógica combinacional y PLCs (Controladores Lógicos Programables).
